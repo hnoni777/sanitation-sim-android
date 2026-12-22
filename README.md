@@ -1,8 +1,8 @@
 # k-환경미화원의 일상~
 
-**[안드로이드 APK 다운로드](https://github.com/hnoni777/sanitation-sim-android/releases/download/v0.60.0/Alley-0.60.0.apk)** · [버전 안내](https://github.com/hnoni777/sanitation-sim-android/releases/tag/v0.60.0)
+**[안드로이드 APK 다운로드](https://github.com/hnoni777/sanitation-sim-android/releases/download/v0.61.2/Alley-0.61.2.apk)** · [버전 안내](https://github.com/hnoni777/sanitation-sim-android/releases/tag/v0.61.2)
 
-**안드로이드용 테스트 빌드 0.60.0** · APK 약 108 MB
+**안드로이드용 테스트 빌드 0.61.2** · APK 약 108 MB
 
 새빛시의 환경미화원이 되어 직접 수거차를 운전하거나 작업원으로 일해 보세요.
 
@@ -14,9 +14,11 @@
 
 ### 이번 버전에서 해 볼 일
 
-운전자 모드에서 적환장 2번 차고의 파란 음식물차에 탑승하세요. 도로변과 골목에서는 동료들이 노란 음식물 봉투만 골라 싣고, 아파트에서는 두 통을 리프트로 비웁니다. 왼쪽 원형 패드는 조향용이고 오른쪽 버튼으로 가속·제동·후진합니다.
+출근길 차량과 수거차에서 왼쪽 원형 패드로 방향을 조절하세요. 오른쪽 위에는 P와 후진, 아래에는 제동과 가속 버튼이 있습니다. 경계석이나 가드레일에 부딪힌 뒤에는 후진을 눌러 차를 빼 보세요.
+
+정차한 차에 뛰어올라 지붕과 보닛을 걸어 다니거나 포터 적재함에서 운전석 지붕까지 이동해 보세요. 차 옆에 착지한 뒤에는 방향 패드만으로 걸어 나올 수 있습니다.
 
 안드로이드 7.0 이상 ARM 기기용 디버그 빌드입니다. 기기에 따라 설치 또는 실행이 제한될 수 있습니다. 아이폰은 지원하지 않습니다.
 
 파일 확인용 SHA-256
-`f36dc94b087581c7df19af7463bbb4a3d9b0981cede38a1a10a554fd3ded49d2`
+`540a4f1f3c97b57af7becbd3f2783c1f508c409a8abe0e4a541662a5d11b8416`
